@@ -12,6 +12,13 @@
     <description>Most recent updates to MistyVPN for Windows.</description>
     <language>en</language>
     <item>
+      <title>1.0.40</title>
+      <sparkle:version>1.0.40</sparkle:version>
+      <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
+      <pubDate>Thu, 17 Dec 2026 19:48:03 GMT</pubDate>
+      <enclosure url="https://github.com/yrahman82/mistyvpn-releases/releases/download/win-v1.0.40/MistyVPN-Setup.exe" sparkle:edSignature="76HFxtnG97JpRffEY/FMvq9gzH3b5bfVDAlMT4Vlp8G/KiiWLbzR1lDOnIXcMGCb8E/nEZxCq5lsoT9vivliCw==" length="161749800" sparkle:installerArguments="/VERYSILENT /SP- /SUPPRESSMSGBOXES /NORESTART" type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.0.39</title>
       <sparkle:version>1.0.39</sparkle:version>
       <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
